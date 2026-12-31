@@ -21,9 +21,12 @@ header,footer,.brand,nav,nav a,.download,.section-title,.setting,.setting>span,.
 header {justify-content:space-between;height:98px}
 header a,footer a,.download {text-decoration:none}
 .brand {font-size:21px;font-weight:650;letter-spacing:-.75px;gap:8px;margin-left:-4px}
-nav {gap:34px;color:#444f5e;font-size:15px;font-weight:500;letter-spacing:-.22px}
+nav {gap:clamp(16px,calc(10vw - 42px),34px);color:#444f5e;font-size:15px;font-weight:500;letter-spacing:-.22px}
 nav a,footer a {gap:4px}
 nav svg,footer svg {width:15px;height:15px}
+.sponsor {gap:6px;min-height:36px;padding:0 12px;border-radius:11px;background:var(--sky);color:var(--blue);font-size:14px;font-weight:550;transition:background .15s}
+.sponsor:hover,.sponsor:focus-visible {background:var(--mist)}
+.sponsor:active {background:#dbe7ff}
 .hero {display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5%;padding:clamp(74px,10.6vh,144px) 0 clamp(114px,15vh,177px);position:relative}
 .intro {padding-bottom:10px}
 h1 {font-weight:600;letter-spacing:-.047em;font-size:clamp(52px,5.05vw,74px);line-height:1.05}
@@ -124,8 +127,9 @@ footer span {margin-right:auto}
 }
 @media (max-width:550px) {
   header {height:72px}
-  nav {gap:18px;font-size:14px}
+  nav {gap:clamp(10px,4vw - 3px,18px);font-size:14px}
   nav a:first-child {display:none}
+  .sponsor {padding:0 10px}
   .brand {font-size:18px;gap:4px}
   .brand img {width:36px;height:36px}
   .intro p {font-size:16px;max-width:345px}
@@ -157,5 +161,11 @@ footer span {margin-right:auto}
   .tabs {gap:3px}
   .tabs button {font-size:11px}
   .foot {padding:10px}
+}
+@media (max-width:384px) {
+  nav a[href="#install"] {display:none}
+}
+@media (max-width:345px) {
+  nav a:not(.sponsor) svg {display:none}
 }
 @media (prefers-reduced-motion:reduce) { * {transition:none!important} }

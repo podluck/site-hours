@@ -14,6 +14,7 @@
 <body>
   <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
     <symbol id="arrow" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 24"><path d="M12 20.5 4 13a5.6 5.6 0 0 1 8-8 5.6 5.6 0 0 1 8 8Z"/></symbol>
     <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></symbol>
     <symbol id="days" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M8 14h.1m3.9 0h.1m3.9 0h.1M8 17.5h.1m3.9 0h.1"/></symbol>
     <symbol id="hours" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
@@ -25,7 +26,12 @@
     <symbol id="next" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
   </svg>
   <header class="frame"><a class="brand" href="./"><img src="icon.png" alt="" width="42" height="42">Site Hours</a>
-    <nav><a href="#how">How it works</a><a href="#install">Install</a><a href="https://github.com/podluck/site-hours">GitHub <svg><use href="#arrow"/></svg></a></nav>
+    <nav>
+      <a href="#how">How it works</a>
+      <a href="#install">Install</a>
+      <a href="https://github.com/podluck/site-hours">GitHub <svg><use href="#arrow"/></svg></a>
+      <a class="sponsor" href="#sponsor"><svg aria-hidden="true"><use href="#heart"/></svg>Sponsor</a>
+    </nav>
   </header>
   <main>
     <section class="frame hero" aria-labelledby="headline">
@@ -72,6 +78,13 @@
         <p><strong>Version 1.0.0 is a community preview.</strong> It’s ad-hoc signed and hasn’t been notarized by Apple. macOS may prevent it from opening. Review <a href="https://support.apple.com/en-us/102445">Apple’s guidance</a> before deciding whether to run it.</p>
         <p>Download the <a href="https://github.com/podluck/site-hours/releases/tag/v1.0.0">release and checksum</a>, verify the ZIP and move Site Hours to Applications. Or <a href="https://github.com/podluck/site-hours#build-from-source">build it from source</a>.</p>
         <p>The app starts with empty lists. Add a website, select <strong>Enable schedule</strong> and approve the macOS prompt. The demo above never changes your Mac.</p>
+      </div>
+    </section>
+    <section class="frame guide" id="sponsor" aria-labelledby="sponsor-title" tabindex="-1">
+      <h2 id="sponsor-title">Sponsor Site Hours</h2>
+      <div class="instructions">
+        <p>Site Hours is free and open source. Our <strong>$99 goal</strong> covers one year in the <a href="https://developer.apple.com/programs/enroll/">Apple Developer Program</a> so we can sign the Mac app and submit it to Apple for notarization.</p>
+        <p>We’ll add a link here when GitHub Sponsors opens for Site Hours.</p>
       </div>
     </section>
   </main>

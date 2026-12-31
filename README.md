@@ -6,6 +6,8 @@ Set a weekly schedule for websites on your Mac. Block news during work, your inb
 
 [Try the interactive demo](https://podluck.github.io/site-hours/) · [Download the Mac preview](https://github.com/podluck/site-hours/releases/download/v1.0.0/Site-Hours-1.0.0-macOS.zip) · [Release notes and checksum](https://github.com/podluck/site-hours/releases/tag/v1.0.0)
 
+**[Sponsor Site Hours](https://podluck.github.io/site-hours/#sponsor)** · Our $99 goal covers one year in the Apple Developer Program so we can sign the app and submit it to Apple for notarization. Site Hours stays free and open source.
+
 ## Get started
 
 This preview targets macOS 14 or later and includes Apple silicon and Intel executables. The app is ad-hoc signed. It has **no Developer ID signature or Apple notarization**. macOS may block a downloaded copy. Read [Apple’s guidance](https://support.apple.com/en-us/102445) before deciding whether to run it. You can also build from source.
